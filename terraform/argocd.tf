@@ -1,7 +1,7 @@
 # =============================================================================
 # ARGOCD INSTALLATION AND CONFIGURATION
 # =============================================================================
-
+# hi this side is vickey saini how about to you 
 # Wait for the cluster and add-ons to be ready
 resource "time_sleep" "wait_for_cluster" {
   create_duration = "30s"
